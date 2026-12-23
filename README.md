@@ -1,14 +1,14 @@
-# МОЯ НЕДЕЛЯ — локальный планировщик
+# МОЯ НЕДЕЛЯ / MY WEEK — локальный планировщик
 
-[**Открыть демо**](https://vremennobeznika.github.io/local-life-planner/)
+Расписание, покупки и личные расходы собраны в одном браузерном приложении. Настраивайте повторяющиеся и разовые дела, отмечайте выполнение, ведите бюджет и сохраняйте переносимую копию своих данных. PWA работает офлайн после первой загрузки; для напоминаний при закрытом браузере предусмотрен экспорт .ics в системный календарь.
 
-Локальный PWA-планировщик: неделя, покупки, финансы и резервные JSON-копии. HTML / CSS / JavaScript; данные хранятся в браузере.
+[**Открыть демо**](https://vremennobeznika.github.io/local-life-planner/) · [Проверка](QA_REPORT.md)
 
 **Быстрый запуск:** `python3 -m http.server 8000` → http://localhost:8000/.
 
-**Попробовать за минуту:** добавьте дело в настройках, отметьте его на неделе и скачайте JSON-копию. Для уведомлений при закрытом браузере используйте экспорт `.ics`; обычные JavaScript-таймеры не гарантируют фоновые сигналы.
+**Попробовать за минуту:** добавьте дело в настройках, отметьте его на неделе и скачайте JSON-копию. JavaScript-таймеры не гарантируют фоновые сигналы.
 
-В отличие от [The Butler](https://github.com/Vremennobeznika/The-butler), этот проект сосредоточен на расписании, покупках и финансах. The Butler дополняет их панелью «Сегодня», бытовыми шаблонами и помощником для Mac.
+**EN:** An installable personal planner for routines, shopping and finances, without accounts or cloud storage. Use offline caching, portable JSON backups, CSV budget export and ICS calendar export. Data is stored locally in the browser, not encrypted or automatically synced.
 
 ## Скриншоты
 
